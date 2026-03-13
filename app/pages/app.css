@@ -1,0 +1,55 @@
+.app-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #333;
+  -webkit-font-smoothing: antialiased;
+
+  animation: page-slide-up 0.5s ease-out;
+}
+
+.app-page > * {
+  opacity: 0;
+  animation: stagger-fade-in 0.4s ease-out forwards;
+}
+
+.app-page > *:nth-child(1) { animation-delay: 0.1s; }
+.app-page > *:nth-child(2) { animation-delay: 0.2s; }
+.app-page > *:nth-child(3) { animation-delay: 0.3s; }
+.app-page > *:nth-child(4) { animation-delay: 0.4s; }
+.app-page > *:nth-child(5) { animation-delay: 0.5s; }
+
+@keyframes page-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes stagger-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-page,
+  .app-page > * {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}

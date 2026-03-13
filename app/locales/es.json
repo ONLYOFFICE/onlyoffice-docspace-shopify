@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "label": "ONLYOFFICE DocSpace ES",
+    "title": "Document collaboration for your Shopify store ES",
+    "description": "Create, edit, and manage documents, spreadsheets, and presentations — all linked to your orders. DocSpace rooms keep every file organized and accessible right from the admin panel. ES",
+    "badge": "Connected to DocSpace ES",
+    "button": {
+      "connect": "Connect DocSpace account ES",
+      "disconnect": "Disconnect ES",
+      "connecting": "Connecting… ES",
+      "disconnecting": "Disconnecting… ES"
+    }
+  },
+  "sections": {
+    "features": "What you can do ES",
+    "feedback": "Feedback & Resources ES"
+  },
+  "features": {
+    "documents": {
+      "title": "Documents ES",
+      "description": "Create and co-edit text documents, spreadsheets, and presentations directly within Shopify. ES"
+    },
+    "rooms": {
+      "title": "Rooms ES",
+      "description": "Organize order files into dedicated rooms with fine-grained access and real-time sync. ES"
+    },
+    "security": {
+      "title": "Security ES",
+      "description": "Keep documents on your infrastructure with encryption, watermarks, and granular permissions. ES"
+    }
+  },
+  "feedback": {
+    "title": "Help us improve this integration ES",
+    "description": "Have a feature request or found a bug? Your feedback shapes the future of the ONLYOFFICE–Shopify integration. ES",
+    "links": {
+      "share": "Share feedback ES",
+      "helpCenter": "Help Center ES",
+      "docspace": "About DocSpace ES"
+    }
+  },
+  "banner": {
+    "connected": "Successfully connected to DocSpace ES",
+    "disconnected": "Successfully disconnected from DocSpace ES"
+  },
+  "rateLimit": {
+    "title": "Too Many Requests ES",
+    "message": "Too many requests. Please try again in a few minutes. ES",
+    "action": "Try Again ES"
+  }
+}

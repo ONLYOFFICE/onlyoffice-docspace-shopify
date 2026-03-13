@@ -1,0 +1,35 @@
+{
+  "name": "ONLYOFFICE Create File FR-CA",
+  "loading": "Loading FR-CA",
+  "fileType": {
+    "label": "File type FR-CA",
+    "document": "Document FR-CA",
+    "spreadsheet": "Spreadsheet FR-CA",
+    "presentation": "Presentation FR-CA"
+  },
+  "fileName": {
+    "label": "File name FR-CA",
+    "placeholder": "Enter file name FR-CA"
+  },
+  "createAndOpen": "Create & Open FR-CA",
+  "messages": {
+    "created": "Created {{title}} FR-CA",
+    "failedCreate": "Failed to create file FR-CA"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings FR-CA.",
+    "rateLimit": "Too many requests. Please try again in a few minutes FR-CA.",
+    "noRoom": "No room found for this order FR-CA.",
+    "noRoomOnTenant": "No room found for this order on {{host}} FR-CA.",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings FR-CA."
+  },
+  "table": {
+    "type": "Type FR-CA",
+    "name": "Name FR-CA",
+    "actions": "Actions FR-CA",
+    "untitled": "Untitled FR-CA",
+    "open": "Open {{title}} FR-CA",
+    "deleteFile": "Delete {{title}} FR-CA",
+    "deleting": "Deleting FR-CA"
+  }
+}

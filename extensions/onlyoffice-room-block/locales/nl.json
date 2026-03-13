@@ -1,0 +1,35 @@
+{
+  "name": "ONLYOFFICE Room Files NL",
+  "heading": "ONLYOFFICE Files NL",
+  "loading": "Loading NL",
+  "loadingFiles": "Loading files NL",
+  "noFiles": "No files in this room yet. NL",
+  "noFilesFound": "No files found. NL",
+  "fileCount": {
+    "one": "{{count}} file NL",
+    "other": "{{count}} files NL"
+  },
+  "fileCountLabel": "File count NL",
+  "openInDocSpace": "Open in DocSpace NL",
+  "createRoom": "Create Room NL",
+  "messages": {
+    "failedCreateRoom": "Failed to create room NL",
+    "failedDeleteFile": "Failed to delete file NL"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings. NL",
+    "rateLimit": "Too many requests. Please try again in a few minutes. NL",
+    "noRoom": "No room found for this order. NL",
+    "noRoomOnTenant": "No room found for this order on {{host}}. NL",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings. NL"
+  },
+  "table": {
+    "type": "Type NL",
+    "name": "Name NL",
+    "actions": "Actions NL",
+    "untitled": "Untitled NL",
+    "open": "Open {{title}} NL",
+    "deleteFile": "Delete {{title}} NL",
+    "deleting": "Deleting NL"
+  }
+}

@@ -1,0 +1,70 @@
+.banner {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+  padding: 14px 18px;
+  margin-bottom: 20px;
+
+  font-size: 14px;
+  line-height: 1.5;
+
+  border-radius: 8px;
+
+  animation: banner-slide-down 0.3s ease;
+}
+
+.banner--success {
+  border: 1px solid #b5e8c8;
+
+  color: #1a7a3a;
+  background: #e6f7ee;
+}
+
+.banner--error {
+  border: 1px solid #fcc;
+
+  color: #d72c0d;
+  background: #fef2f2;
+}
+
+.banner--fade-out {
+  animation: banner-fade-out 0.3s ease forwards;
+}
+
+.banner__dismiss {
+  margin-left: auto;
+  padding: 0 4px;
+
+  border: none;
+  
+  font-family: inherit;
+  font-size: 18px;
+  
+  opacity: 0.6;
+  color: inherit;
+  background: none;
+  cursor: pointer;
+}
+
+.banner__dismiss:hover {
+  opacity: 1;
+}
+
+@keyframes banner-slide-down {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes banner-fade-out {
+  to {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}

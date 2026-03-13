@@ -1,0 +1,35 @@
+{
+  "name": "ONLYOFFICE Create File JA",
+  "loading": "Loading JA",
+  "fileType": {
+    "label": "File type JA",
+    "document": "Document JA",
+    "spreadsheet": "Spreadsheet JA",
+    "presentation": "Presentation JA"
+  },
+  "fileName": {
+    "label": "File name JA",
+    "placeholder": "Enter file name JA"
+  },
+  "createAndOpen": "Create & Open JA",
+  "messages": {
+    "created": "Created {{title}} JA",
+    "failedCreate": "Failed to create file JA"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings JA.",
+    "rateLimit": "Too many requests. Please try again in a few minutes JA.",
+    "noRoom": "No room found for this order. JA.",
+    "noRoomOnTenant": "No room found for this order on {{host}} JA.",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings JA."
+  },
+  "table": {
+    "type": "Type JA",
+    "name": "Name JA",
+    "actions": "Actions JA",
+    "untitled": "Untitled JA",
+    "open": "Open {{title}} JA",
+    "deleteFile": "Delete {{title}} JA",
+    "deleting": "Deleting JA"
+  }
+}

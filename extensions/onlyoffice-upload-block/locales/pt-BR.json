@@ -1,0 +1,28 @@
+{
+  "name": "ONLYOFFICE Upload File PT-BR",
+  "heading": "Upload to ONLYOFFICE PT-BR",
+  "loading": "Loading PT-BR",
+  "dropZoneLabel": "Upload file to DocSpace PT-BR",
+  "uploading": "Uploading PT-BR",
+  "uploadingText": "Uploading… PT-BR",
+  "messages": {
+    "uploaded": "Uploaded {{title}} PT-BR",
+    "uploadFailed": "Upload failed PT-BR"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings. PT-BR",
+    "rateLimit": "Too many requests. Please try again in a few minutes. PT-BR",
+    "noRoom": "No room found for this order. PT-BR",
+    "noRoomOnTenant": "No room found for this order on {{host}}. PT-BR",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings. PT-BR"
+  },
+  "table": {
+    "type": "Type PT-BR",
+    "name": "Name PT-BR",
+    "actions": "Actions PT-BR",
+    "untitled": "Untitled PT-BR",
+    "open": "Open {{title}} PT-BR",
+    "deleteFile": "Delete {{title}} PT-BR",
+    "deleting": "Deleting PT-BR"
+  }
+}

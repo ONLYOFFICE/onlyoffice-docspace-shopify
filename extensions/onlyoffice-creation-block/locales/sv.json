@@ -1,0 +1,35 @@
+{
+  "name": "ONLYOFFICE Create File SV",
+  "loading": "Loading SV",
+  "fileType": {
+    "label": "File type SV",
+    "document": "Document SV",
+    "spreadsheet": "Spreadsheet SV",
+    "presentation": "Presentation SV"
+  },
+  "fileName": {
+    "label": "File name SV",
+    "placeholder": "Enter file name SV"
+  },
+  "createAndOpen": "Create & Open SV",
+  "messages": {
+    "created": "Created {{title}} SV",
+    "failedCreate": "Failed to create file SV"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings SV.",
+    "rateLimit": "Too many requests. Please try again in a few minutes SV.",
+    "noRoom": "No room found for this order SV.",
+    "noRoomOnTenant": "No room found for this order on {{host}} SV.",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings SV."
+  },
+  "table": {
+    "type": "Type SV",
+    "name": "Name SV",
+    "actions": "Actions SV",
+    "untitled": "Untitled SV",
+    "open": "Open {{title}} SV",
+    "deleteFile": "Delete {{title}} SV",
+    "deleting": "Deleting SV"
+  }
+}

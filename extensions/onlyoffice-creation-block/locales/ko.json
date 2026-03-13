@@ -1,0 +1,35 @@
+{
+  "name": "ONLYOFFICE Create File KO",
+  "loading": "Loading KO",
+  "fileType": {
+    "label": "File type KO",
+    "document": "Document KO",
+    "spreadsheet": "Spreadsheet KO",
+    "presentation": "Presentation KO"
+  },
+  "fileName": {
+    "label": "File name KO",
+    "placeholder": "Enter file name KO"
+  },
+  "createAndOpen": "Create & Open KO",
+  "messages": {
+    "created": "Created {{title}} KO",
+    "failedCreate": "Failed to create file KO"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings KO.",
+    "rateLimit": "Too many requests. Please try again in a few minutes KO.",
+    "noRoom": "No room found for this order. KO",
+    "noRoomOnTenant": "No room found for this order on {{host}} KO.",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings KO."
+  },
+  "table": {
+    "type": "Type KO",
+    "name": "Name KO",
+    "actions": "Actions KO",
+    "untitled": "Untitled KO",
+    "open": "Open {{title}} KO",
+    "deleteFile": "Delete {{title}} KO",
+    "deleting": "Deleting KO"
+  }
+}

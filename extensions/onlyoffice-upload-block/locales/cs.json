@@ -1,0 +1,28 @@
+{
+  "name": "ONLYOFFICE Upload File CS",
+  "heading": "Upload to ONLYOFFICE CS",
+  "loading": "Loading CS",
+  "dropZoneLabel": "Upload file to DocSpace CS",
+  "uploading": "Uploading CS",
+  "uploadingText": "Uploading… CS",
+  "messages": {
+    "uploaded": "Uploaded {{title}} CS",
+    "uploadFailed": "Upload failed CS"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings. CS",
+    "rateLimit": "Too many requests. Please try again in a few minutes. CS",
+    "noRoom": "No room found for this order. CS",
+    "noRoomOnTenant": "No room found for this order on {{host}}. CS",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings. CS"
+  },
+  "table": {
+    "type": "Type CS",
+    "name": "Name CS",
+    "actions": "Actions CS",
+    "untitled": "Untitled CS",
+    "open": "Open {{title}} CS",
+    "deleteFile": "Delete {{title}} CS",
+    "deleting": "Deleting CS"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "label": "ONLYOFFICE DocSpace ZH-CN",
+    "title": "Document collaboration for your Shopify store ZH-CN",
+    "description": "Create, edit, and manage documents, spreadsheets, and presentations — all linked to your orders. DocSpace rooms keep every file organized and accessible right from the admin panel. ZH-CN",
+    "badge": "Connected to DocSpace ZH-CN",
+    "button": {
+      "connect": "Connect DocSpace account ZH-CN",
+      "disconnect": "Disconnect ZH-CN",
+      "connecting": "Connecting… ZH-CN",
+      "disconnecting": "Disconnecting… ZH-CN"
+    }
+  },
+  "sections": {
+    "features": "What you can do ZH-CN",
+    "feedback": "Feedback & Resources ZH-CN"
+  },
+  "features": {
+    "documents": {
+      "title": "Documents ZH-CN",
+      "description": "Create and co-edit text documents, spreadsheets, and presentations directly within Shopify. ZH-CN"
+    },
+    "rooms": {
+      "title": "Rooms ZH-CN",
+      "description": "Organize order files into dedicated rooms with fine-grained access and real-time sync. ZH-CN"
+    },
+    "security": {
+      "title": "Security ZH-CN",
+      "description": "Keep documents on your infrastructure with encryption, watermarks, and granular permissions. ZH-CN"
+    }
+  },
+  "feedback": {
+    "title": "Help us improve this integration ZH-CN",
+    "description": "Have a feature request or found a bug? Your feedback shapes the future of the ONLYOFFICE–Shopify integration. ZH-CN",
+    "links": {
+      "share": "Share feedback ZH-CN",
+      "helpCenter": "Help Center ZH-CN",
+      "docspace": "About DocSpace ZH-CN"
+    }
+  },
+  "banner": {
+    "connected": "Successfully connected to DocSpace ZH-CN",
+    "disconnected": "Successfully disconnected from DocSpace ZH-CN"
+  },
+  "rateLimit": {
+    "title": "Too Many Requests ZH-CN",
+    "message": "Too many requests. Please try again in a few minutes. ZH-CN",
+    "action": "Try Again ZH-CN"
+  }
+}

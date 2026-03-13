@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "label": "ONLYOFFICE DocSpace PT-BR",
+    "title": "Document collaboration for your Shopify store PT-BR",
+    "description": "Create, edit, and manage documents, spreadsheets, and presentations — all linked to your orders. DocSpace rooms keep every file organized and accessible right from the admin panel. PT-BR",
+    "badge": "Connected to DocSpace PT-BR",
+    "button": {
+      "connect": "Connect DocSpace account PT-BR",
+      "disconnect": "Disconnect PT-BR",
+      "connecting": "Connecting… PT-BR",
+      "disconnecting": "Disconnecting… PT-BR"
+    }
+  },
+  "sections": {
+    "features": "What you can do PT-BR",
+    "feedback": "Feedback & Resources PT-BR"
+  },
+  "features": {
+    "documents": {
+      "title": "Documents PT-BR",
+      "description": "Create and co-edit text documents, spreadsheets, and presentations directly within Shopify. PT-BR"
+    },
+    "rooms": {
+      "title": "Rooms PT-BR",
+      "description": "Organize order files into dedicated rooms with fine-grained access and real-time sync. PT-BR"
+    },
+    "security": {
+      "title": "Security PT-BR",
+      "description": "Keep documents on your infrastructure with encryption, watermarks, and granular permissions. PT-BR"
+    }
+  },
+  "feedback": {
+    "title": "Help us improve this integration PT-BR",
+    "description": "Have a feature request or found a bug? Your feedback shapes the future of the ONLYOFFICE–Shopify integration. PT-BR",
+    "links": {
+      "share": "Share feedback PT-BR",
+      "helpCenter": "Help Center PT-BR",
+      "docspace": "About DocSpace PT-BR"
+    }
+  },
+  "banner": {
+    "connected": "Successfully connected to DocSpace PT-BR",
+    "disconnected": "Successfully disconnected from DocSpace PT-BR"
+  },
+  "rateLimit": {
+    "title": "Too Many Requests PT-BR",
+    "message": "Too many requests. Please try again in a few minutes. PT-BR",
+    "action": "Try Again PT-BR"
+  }
+}

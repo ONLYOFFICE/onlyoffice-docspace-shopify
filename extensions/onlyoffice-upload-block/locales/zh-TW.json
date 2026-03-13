@@ -1,0 +1,28 @@
+{
+  "name": "ONLYOFFICE Upload File ZH-TW",
+  "heading": "Upload to ONLYOFFICE ZH-TW",
+  "loading": "Loading ZH-TW",
+  "dropZoneLabel": "Upload file to DocSpace ZH-TW",
+  "uploading": "Uploading ZH-TW",
+  "uploadingText": "Uploading… ZH-TW",
+  "messages": {
+    "uploaded": "Uploaded {{title}} ZH-TW",
+    "uploadFailed": "Upload failed ZH-TW"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings. ZH-TW",
+    "rateLimit": "Too many requests. Please try again in a few minutes. ZH-TW",
+    "noRoom": "No room found for this order. ZH-TW",
+    "noRoomOnTenant": "No room found for this order on {{host}}. ZH-TW",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings. ZH-TW"
+  },
+  "table": {
+    "type": "Type ZH-TW",
+    "name": "Name ZH-TW",
+    "actions": "Actions ZH-TW",
+    "untitled": "Untitled ZH-TW",
+    "open": "Open {{title}} ZH-TW",
+    "deleteFile": "Delete {{title}} ZH-TW",
+    "deleting": "Deleting ZH-TW"
+  }
+}

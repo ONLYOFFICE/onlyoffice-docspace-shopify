@@ -1,0 +1,35 @@
+{
+  "name": "ONLYOFFICE Create File ZH-CN",
+  "loading": "Loading ZH-CN",
+  "fileType": {
+    "label": "File type ZH-CN",
+    "document": "Document ZH-CN",
+    "spreadsheet": "Spreadsheet ZH-CN",
+    "presentation": "Presentation ZH-CN"
+  },
+  "fileName": {
+    "label": "File name ZH-CN",
+    "placeholder": "Enter file name ZH-CN"
+  },
+  "createAndOpen": "Create & Open ZH-CN",
+  "messages": {
+    "created": "Created {{title}} ZH-CN",
+    "failedCreate": "Failed to create file ZH-CN"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings ZH-CN.",
+    "rateLimit": "Too many requests. Please try again in a few minutes ZH-CN.",
+    "noRoom": "No room found for this order ZH-CN.",
+    "noRoomOnTenant": "No room found for this order on {{host}} ZH-CN.",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings ZH-CN."
+  },
+  "table": {
+    "type": "Type ZH-CN",
+    "name": "Name ZH-CN",
+    "actions": "Actions ZH-CN",
+    "untitled": "Untitled ZH-CN",
+    "open": "Open {{title}} ZH-CN",
+    "deleteFile": "Delete {{title}} ZH-CN",
+    "deleting": "Deleting ZH-CN"
+  }
+}

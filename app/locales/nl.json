@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "label": "ONLYOFFICE DocSpace NL",
+    "title": "Document collaboration for your Shopify store NL",
+    "description": "Create, edit, and manage documents, spreadsheets, and presentations — all linked to your orders. DocSpace rooms keep every file organized and accessible right from the admin panel. NL",
+    "badge": "Connected to DocSpace NL",
+    "button": {
+      "connect": "Connect DocSpace account NL",
+      "disconnect": "Disconnect NL",
+      "connecting": "Connecting… NL",
+      "disconnecting": "Disconnecting… NL"
+    }
+  },
+  "sections": {
+    "features": "What you can do NL",
+    "feedback": "Feedback & Resources NL"
+  },
+  "features": {
+    "documents": {
+      "title": "Documents NL",
+      "description": "Create and co-edit text documents, spreadsheets, and presentations directly within Shopify. NL"
+    },
+    "rooms": {
+      "title": "Rooms NL",
+      "description": "Organize order files into dedicated rooms with fine-grained access and real-time sync. NL"
+    },
+    "security": {
+      "title": "Security NL",
+      "description": "Keep documents on your infrastructure with encryption, watermarks, and granular permissions. NL"
+    }
+  },
+  "feedback": {
+    "title": "Help us improve this integration NL",
+    "description": "Have a feature request or found a bug? Your feedback shapes the future of the ONLYOFFICE–Shopify integration. NL",
+    "links": {
+      "share": "Share feedback NL",
+      "helpCenter": "Help Center NL",
+      "docspace": "About DocSpace NL"
+    }
+  },
+  "banner": {
+    "connected": "Successfully connected to DocSpace NL",
+    "disconnected": "Successfully disconnected from DocSpace NL"
+  },
+  "rateLimit": {
+    "title": "Too Many Requests NL",
+    "message": "Too many requests. Please try again in a few minutes. NL",
+    "action": "Try Again NL"
+  }
+}

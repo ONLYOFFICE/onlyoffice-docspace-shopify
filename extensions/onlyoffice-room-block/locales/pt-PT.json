@@ -1,0 +1,35 @@
+{
+  "name": "ONLYOFFICE Room Files PT-PT",
+  "heading": "ONLYOFFICE Files PT-PT",
+  "loading": "Loading PT-PT",
+  "loadingFiles": "Loading files PT-PT",
+  "noFiles": "No files in this room yet. PT-PT",
+  "noFilesFound": "No files found. PT-PT",
+  "fileCount": {
+    "one": "{{count}} file PT-PT",
+    "other": "{{count}} files PT-PT"
+  },
+  "fileCountLabel": "File count PT-PT",
+  "openInDocSpace": "Open in DocSpace PT-PT",
+  "createRoom": "Create Room PT-PT",
+  "messages": {
+    "failedCreateRoom": "Failed to create room PT-PT",
+    "failedDeleteFile": "Failed to delete file PT-PT"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings. PT-PT",
+    "rateLimit": "Too many requests. Please try again in a few minutes. PT-PT",
+    "noRoom": "No room found for this order. PT-PT",
+    "noRoomOnTenant": "No room found for this order on {{host}}. PT-PT",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings. PT-PT"
+  },
+  "table": {
+    "type": "Type PT-PT",
+    "name": "Name PT-PT",
+    "actions": "Actions PT-PT",
+    "untitled": "Untitled PT-PT",
+    "open": "Open {{title}} PT-PT",
+    "deleteFile": "Delete {{title}} PT-PT",
+    "deleting": "Deleting PT-PT"
+  }
+}

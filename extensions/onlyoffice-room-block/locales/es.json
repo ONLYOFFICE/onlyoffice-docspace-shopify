@@ -1,0 +1,35 @@
+{
+  "name": "ONLYOFFICE Room Files ES",
+  "heading": "ONLYOFFICE Files ES",
+  "loading": "Loading ES",
+  "loadingFiles": "Loading files ES",
+  "noFiles": "No files in this room yet. ES",
+  "noFilesFound": "No files found. ES",
+  "fileCount": {
+    "one": "{{count}} file ES",
+    "other": "{{count}} files ES"
+  },
+  "fileCountLabel": "File count ES",
+  "openInDocSpace": "Open in DocSpace ES",
+  "createRoom": "Create Room ES",
+  "messages": {
+    "failedCreateRoom": "Failed to create room ES",
+    "failedDeleteFile": "Failed to delete file ES"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings. ES",
+    "rateLimit": "Too many requests. Please try again in a few minutes. ES",
+    "noRoom": "No room found for this order. ES",
+    "noRoomOnTenant": "No room found for this order on {{host}}. ES",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings. ES"
+  },
+  "table": {
+    "type": "Type ES",
+    "name": "Name ES",
+    "actions": "Actions ES",
+    "untitled": "Untitled ES",
+    "open": "Open {{title}} ES",
+    "deleteFile": "Delete {{title}} ES",
+    "deleting": "Deleting ES"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "ONLYOFFICE Room Files ZH-CN",
+  "heading": "ONLYOFFICE Files ZH-CN",
+  "loading": "Loading ZH-CN",
+  "loadingFiles": "Loading files ZH-CN",
+  "noFiles": "No files in this room yet. ZH-CN",
+  "noFilesFound": "No files found. ZH-CN",
+  "fileCount": {
+    "one": "{{count}} file ZH-CN",
+    "other": "{{count}} files ZH-CN"
+  },
+  "fileCountLabel": "File count ZH-CN",
+  "openInDocSpace": "Open in DocSpace ZH-CN",
+  "createRoom": "Create Room ZH-CN",
+  "messages": {
+    "failedCreateRoom": "Failed to create room ZH-CN",
+    "failedDeleteFile": "Failed to delete file ZH-CN"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings. ZH-CN",
+    "rateLimit": "Too many requests. Please try again in a few minutes. ZH-CN",
+    "noRoom": "No room found for this order. ZH-CN",
+    "noRoomOnTenant": "No room found for this order on {{host}}. ZH-CN",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings. ZH-CN"
+  },
+  "table": {
+    "type": "Type ZH-CN",
+    "name": "Name ZH-CN",
+    "actions": "Actions ZH-CN",
+    "untitled": "Untitled ZH-CN",
+    "open": "Open {{title}} ZH-CN",
+    "deleteFile": "Delete {{title}} ZH-CN",
+    "deleting": "Deleting ZH-CN"
+  }
+}

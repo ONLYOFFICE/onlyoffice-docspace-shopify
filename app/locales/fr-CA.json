@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "label": "ONLYOFFICE DocSpace FR-CA",
+    "title": "Document collaboration for your Shopify store FR-CA",
+    "description": "Create, edit, and manage documents, spreadsheets, and presentations — all linked to your orders. DocSpace rooms keep every file organized and accessible right from the admin panel. FR-CA",
+    "badge": "Connected to DocSpace FR-CA",
+    "button": {
+      "connect": "Connect DocSpace account FR-CA",
+      "disconnect": "Disconnect FR-CA",
+      "connecting": "Connecting… FR-CA",
+      "disconnecting": "Disconnecting… FR-CA"
+    }
+  },
+  "sections": {
+    "features": "What you can do FR-CA",
+    "feedback": "Feedback & Resources FR-CA"
+  },
+  "features": {
+    "documents": {
+      "title": "Documents FR-CA",
+      "description": "Create and co-edit text documents, spreadsheets, and presentations directly within Shopify. FR-CA"
+    },
+    "rooms": {
+      "title": "Rooms FR-CA",
+      "description": "Organize order files into dedicated rooms with fine-grained access and real-time sync. FR-CA"
+    },
+    "security": {
+      "title": "Security FR-CA",
+      "description": "Keep documents on your infrastructure with encryption, watermarks, and granular permissions. FR-CA"
+    }
+  },
+  "feedback": {
+    "title": "Help us improve this integration FR-CA",
+    "description": "Have a feature request or found a bug? Your feedback shapes the future of the ONLYOFFICE–Shopify integration. FR-CA",
+    "links": {
+      "share": "Share feedback FR-CA",
+      "helpCenter": "Help Center FR-CA",
+      "docspace": "About DocSpace FR-CA"
+    }
+  },
+  "banner": {
+    "connected": "Successfully connected to DocSpace FR-CA",
+    "disconnected": "Successfully disconnected from DocSpace FR-CA"
+  },
+  "rateLimit": {
+    "title": "Too Many Requests FR-CA",
+    "message": "Too many requests. Please try again in a few minutes. FR-CA",
+    "action": "Try Again FR-CA"
+  }
+}

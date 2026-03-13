@@ -1,0 +1,28 @@
+{
+  "name": "ONLYOFFICE Upload File SV",
+  "heading": "Upload to ONLYOFFICE SV",
+  "loading": "Loading SV",
+  "dropZoneLabel": "Upload file to DocSpace SV",
+  "uploading": "Uploading SV",
+  "uploadingText": "Uploading… SV",
+  "messages": {
+    "uploaded": "Uploaded {{title}} SV",
+    "uploadFailed": "Upload failed SV"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings. SV",
+    "rateLimit": "Too many requests. Please try again in a few minutes. SV",
+    "noRoom": "No room found for this order. SV",
+    "noRoomOnTenant": "No room found for this order on {{host}}. SV",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings. SV"
+  },
+  "table": {
+    "type": "Type SV",
+    "name": "Name SV",
+    "actions": "Actions SV",
+    "untitled": "Untitled SV",
+    "open": "Open {{title}} SV",
+    "deleteFile": "Delete {{title}} SV",
+    "deleting": "Deleting SV"
+  }
+}

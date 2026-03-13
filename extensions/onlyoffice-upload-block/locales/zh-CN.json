@@ -1,0 +1,28 @@
+{
+  "name": "ONLYOFFICE Upload File ZH-CN",
+  "heading": "Upload to ONLYOFFICE ZH-CN",
+  "loading": "Loading ZH-CN",
+  "dropZoneLabel": "Upload file to DocSpace ZH-CN",
+  "uploading": "Uploading ZH-CN",
+  "uploadingText": "Uploading… ZH-CN",
+  "messages": {
+    "uploaded": "Uploaded {{title}} ZH-CN",
+    "uploadFailed": "Upload failed ZH-CN"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings. ZH-CN",
+    "rateLimit": "Too many requests. Please try again in a few minutes. ZH-CN",
+    "noRoom": "No room found for this order. ZH-CN",
+    "noRoomOnTenant": "No room found for this order on {{host}}. ZH-CN",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings. ZH-CN"
+  },
+  "table": {
+    "type": "Type ZH-CN",
+    "name": "Name ZH-CN",
+    "actions": "Actions ZH-CN",
+    "untitled": "Untitled ZH-CN",
+    "open": "Open {{title}} ZH-CN",
+    "deleteFile": "Delete {{title}} ZH-CN",
+    "deleting": "Deleting ZH-CN"
+  }
+}

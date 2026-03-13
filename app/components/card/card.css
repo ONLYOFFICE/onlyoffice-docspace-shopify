@@ -1,0 +1,162 @@
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .features {
+    grid-template-columns: 1fr;
+  }
+}
+
+.feature {
+  padding: 24px 20px;
+
+  border: 1px solid #e1e3e5;
+  border-radius: 12px;
+
+  background: #fff;
+
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.feature:hover {
+  transform: translateY(-4px);
+
+  border-color: #ccc;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.feature:active {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.feature__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+  margin-bottom: 14px;
+
+  font-size: 20px;
+  border-radius: 10px;
+
+  transition: transform 0.3s ease;
+}
+
+.feature:hover .feature__icon {
+  transform: scale(1.1);
+}
+
+.feature__title {
+  margin: 0 0 6px;
+
+  font-size: 14px;
+  font-weight: 650;
+  color: #333;
+}
+
+.feature__description {
+  margin: 0;
+
+  font-size: 13px;
+  line-height: 1.5;
+  color: #637381;
+}
+
+.card {
+  padding: 24px;
+
+  border: 1px solid #e1e3e5;
+  border-radius: 12px;
+
+  background: #fff;
+
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover {
+  border-color: #d1d5db;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.card__row {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .card__row {
+    flex-direction: column;
+  }
+}
+
+.card__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+
+  font-size: 22px;
+  border-radius: 10px;
+
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .card__icon {
+  transform: scale(1.08);
+}
+
+.card__content {
+  flex: 1;
+}
+
+.card__title {
+  margin: 0 0 6px;
+
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.card__text {
+  margin: 0;
+
+  font-size: 13px;
+  line-height: 1.55;
+  color: #637381;
+}
+
+.card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feature,
+  .feature__icon,
+  .card,
+  .card__icon {
+    transition: none;
+  }
+
+  .feature:hover,
+  .card:hover {
+    transform: none;
+  }
+
+  .feature:hover .feature__icon,
+  .card:hover .card__icon {
+    transform: none;
+  }
+}

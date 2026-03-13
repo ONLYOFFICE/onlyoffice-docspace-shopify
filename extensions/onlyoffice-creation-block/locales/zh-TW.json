@@ -1,0 +1,35 @@
+{
+  "name": "ONLYOFFICE Create File ZH-TW",
+  "loading": "Loading ZH-TW",
+  "fileType": {
+    "label": "File type ZH-TW",
+    "document": "Document ZH-TW",
+    "spreadsheet": "Spreadsheet ZH-TW",
+    "presentation": "Presentation ZH-TW"
+  },
+  "fileName": {
+    "label": "File name ZH-TW",
+    "placeholder": "Enter file name ZH-TW"
+  },
+  "createAndOpen": "Create & Open ZH-TW",
+  "messages": {
+    "created": "Created {{title}} ZH-TW",
+    "failedCreate": "Failed to create file ZH-TW"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings ZH-TW.",
+    "rateLimit": "Too many requests. Please try again in a few minutes ZH-TW.",
+    "noRoom": "No room found for this order ZH-TW.",
+    "noRoomOnTenant": "No room found for this order on {{host}} ZH-TW.",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings ZH-TW."
+  },
+  "table": {
+    "type": "Type ZH-TW",
+    "name": "Name ZH-TW",
+    "actions": "Actions ZH-TW",
+    "untitled": "Untitled ZH-TW",
+    "open": "Open {{title}} ZH-TW",
+    "deleteFile": "Delete {{title}} ZH-TW",
+    "deleting": "Deleting ZH-TW"
+  }
+}

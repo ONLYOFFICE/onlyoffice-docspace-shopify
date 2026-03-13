@@ -1,0 +1,35 @@
+{
+  "name": "ONLYOFFICE Room Files ZH-TW",
+  "heading": "ONLYOFFICE Files ZH-TW",
+  "loading": "Loading ZH-TW",
+  "loadingFiles": "Loading files ZH-TW",
+  "noFiles": "No files in this room yet. ZH-TW",
+  "noFilesFound": "No files found. ZH-TW",
+  "fileCount": {
+    "one": "{{count}} file ZH-TW",
+    "other": "{{count}} files ZH-TW"
+  },
+  "fileCountLabel": "File count ZH-TW",
+  "openInDocSpace": "Open in DocSpace ZH-TW",
+  "createRoom": "Create Room ZH-TW",
+  "messages": {
+    "failedCreateRoom": "Failed to create room ZH-TW",
+    "failedDeleteFile": "Failed to delete file ZH-TW"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings. ZH-TW",
+    "rateLimit": "Too many requests. Please try again in a few minutes. ZH-TW",
+    "noRoom": "No room found for this order. ZH-TW",
+    "noRoomOnTenant": "No room found for this order on {{host}}. ZH-TW",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings. ZH-TW"
+  },
+  "table": {
+    "type": "Type ZH-TW",
+    "name": "Name ZH-TW",
+    "actions": "Actions ZH-TW",
+    "untitled": "Untitled ZH-TW",
+    "open": "Open {{title}} ZH-TW",
+    "deleteFile": "Delete {{title}} ZH-TW",
+    "deleting": "Deleting ZH-TW"
+  }
+}

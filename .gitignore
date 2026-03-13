@@ -1,0 +1,41 @@
+# Dependencies
+node_modules
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Shopify CLI
+.shopify
+
+# Build output
+dist
+build
+.cache
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+prisma/*.db
+prisma/*.db-journal
+
+# Uploads directory (user-uploaded files)
+uploads/
+
+# Temporary files
+*.tmp
+*.temp
+
+# React Router generated types
+.react-router
+deployment/.env

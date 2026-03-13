@@ -1,0 +1,99 @@
+.badge {
+  max-width: 220px;
+  display: inline-flex;
+  align-items: center;
+
+  gap: 6px;
+  padding: 6px 14px;
+  margin-right: 16px;
+
+  border-radius: 20px;
+
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+
+  white-space: nowrap;
+  overflow: hidden;
+  transition:
+    max-width 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.3s ease,
+    padding-left 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+    padding-right 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+    margin-right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.badge--exiting {
+  max-width: 0;
+
+  padding-left: 0;
+  padding-right: 0;
+  margin-right: 0;
+
+  opacity: 0;
+}
+
+.badge--connected {
+  color: #fff;
+  backdrop-filter: blur(4px);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.badge--success {
+  color: #1a7a3a;
+  background: #e6f7ee;
+}
+
+.badge--warning {
+  color: #8a6d00;
+  background: #fff8e6;
+}
+
+.badge--error {
+  color: #d72c0d;
+  background: #fef2f2;
+}
+
+.badge--info {
+  color: #4285f4;
+  background: #e8f0fe;
+}
+
+.badge__dot {
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: currentColor;
+  box-shadow: 0 0 6px currentColor;
+  animation: badge-pulse 2s ease-in-out infinite;
+}
+
+.badge--connected .badge__dot {
+  background: #b5ffc0;
+  box-shadow: 0 0 6px rgba(181, 255, 192, 0.6);
+}
+
+@keyframes badge-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1.15);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .badge {
+    transition: none;
+  }
+  .badge--exiting {
+    opacity: 0;
+  }
+  .badge__dot {
+    animation: none;
+  }
+}

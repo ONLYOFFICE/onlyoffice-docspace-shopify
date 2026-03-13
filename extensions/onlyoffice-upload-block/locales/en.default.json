@@ -1,0 +1,28 @@
+{
+  "name": "ONLYOFFICE Upload File",
+  "heading": "Upload to ONLYOFFICE",
+  "loading": "Loading",
+  "dropZoneLabel": "Upload file to DocSpace",
+  "uploading": "Uploading",
+  "uploadingText": "Uploading\u2026",
+  "messages": {
+    "uploaded": "Uploaded {{title}}",
+    "uploadFailed": "Upload failed"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings.",
+    "rateLimit": "Too many requests. Please try again in a few minutes.",
+    "noRoom": "No room found for this order.",
+    "noRoomOnTenant": "No room found for this order on {{host}}.",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings."
+  },
+  "table": {
+    "type": "Type",
+    "name": "Name",
+    "actions": "Actions",
+    "untitled": "Untitled",
+    "open": "Open {{title}}",
+    "deleteFile": "Delete {{title}}",
+    "deleting": "Deleting"
+  }
+}

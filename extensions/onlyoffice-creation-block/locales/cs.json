@@ -1,0 +1,35 @@
+{
+  "name": "ONLYOFFICE Create File CS",
+  "loading": "Loading CS",
+  "fileType": {
+    "label": "File type CS",
+    "document": "Document CS",
+    "spreadsheet": "Spreadsheet CS",
+    "presentation": "Presentation CS"
+  },
+  "fileName": {
+    "label": "File name CS",
+    "placeholder": "Enter file name CS"
+  },
+  "createAndOpen": "Create & Open CS",
+  "messages": {
+    "created": "Created {{title}} CS",
+    "failedCreate": "Failed to create file CS"
+  },
+  "warnings": {
+    "noTokens": "Connect your DocSpace account in the app settings CS.",
+    "rateLimit": "Too many requests. Please try again in a few minutes CS.",
+    "noRoom": "No room found for this order CS.",
+    "noRoomOnTenant": "No room found for this order on {{host}} CS.",
+    "reconnect": "If the room was created on a different DocSpace tenant, please reconnect to that tenant in the app settings CS."
+  },
+  "table": {
+    "type": "Type CS",
+    "name": "Name CS",
+    "actions": "Actions CS",
+    "untitled": "Untitled CS",
+    "open": "Open {{title}} CS",
+    "deleteFile": "Delete {{title}} CS",
+    "deleting": "Deleting CS"
+  }
+}

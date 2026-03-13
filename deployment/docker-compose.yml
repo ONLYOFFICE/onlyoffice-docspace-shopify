@@ -1,0 +1,24 @@
+include:
+  - docker-compose.common.yml
+
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile
+    env_file:
+      - ../.env
+    restart: unless-stopped
+    ports:
+      - "4000:4000"
+    environment:
+      NODE_ENV: production
+      PORT: 4000
+      DATABASE_URL: mysql://root:${MYSQL_ROOT_PASSWORD:-password}@mysql:3306/${MYSQL_DATABASE:-shopify_onlyoffice}
+      REDIS_URL: redis://:${REDIS_PASSWORD:-password}@redis:${REDIS_PORT:-6379}
+    command: ["sh", "-c", "npx prisma generate && npx prisma db push && node server.mjs"]
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
